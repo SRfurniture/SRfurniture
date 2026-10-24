@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | SR FURNITURE</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background: #f7f6f3;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            width: 100%;
+            background: rgba(247,244,238,.94);
+            border-bottom: 1px solid rgba(29,33,29,.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            max-width: 1250px;
+            margin: auto;
+            height: 82px;
+            padding: 0 30px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-text {
+            font-family: "DM Serif Display", serif;
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+
+        
+    
+
+        .logo-sub {
+            font-size: 8px;
+            letter-spacing: 3px;
+            color: #777;
+            display: block;
+            margin-top: -5px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        nav a {
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 1.3px;
+            text-transform: uppercase;
+            position: relative;
+            padding: 8px 0;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 1px;
+            background: #222;
+            transition: 0.3s;
+        }
+
+        nav a:hover::after,
+        nav a.active::after {
+            width: 100%;
+        }
+
+        .consult-btn {
+            background: #b86c4b;
+            color: white;
+            padding: 14px 22px;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .consult-btn:hover {
+            background: #222;
+        }
+
+        /* Mobile Menu */
+
+        .menu-btn {
+            display: none;
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            max-width: 1250px;
+            margin: auto;
+            padding: 65px 30px 30px;
+
+            position: relative;
+            min-height: 430px;
+
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            width: 55%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .small-title {
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 11px;
+            color: #a56b4f;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-family: "DM Serif Display", serif;
+            font-size: clamp(55px, 7vw, 95px);
+            font-weight: 400;
+            line-height: 0.98;
+            max-width: 750px;
+        }
+
+        .hero h1 span {
+            color: #b86c4b;
+        }
+
+        .hero p {
+            margin-top: 25px;
+            max-width: 500px;
+            color: #777;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .hero-image {
+            position: absolute;
+            right: 30px;
+            top: 45px;
+            width: 48%;
+            height: 390px;
+            overflow: hidden;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* =========================
+           CONTACT AREA
+        ========================= */
+
+        .contact-section {
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 60px 30px 100px;
+
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 60px;
+        }
+
+        .form-box {
+            background: white;
+            padding: 50px;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.05);
+        }
+
+        .form-box h2 {
+            font-family: "DM Serif Display", serif;
+            font-size: 38px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+
+        .form-box .subtitle {
+            font-size: 13px;
+            color: #999;
+            margin-bottom: 35px;
+            max-width: 450px;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #777;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid #cfcfcf;
+            background: transparent;
+
+            padding: 12px 0;
+
+            font-family: "Inter", sans-serif;
+            font-size: 13px;
+            outline: none;
+
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-bottom-color: #b86c4b;
+        }
+
+        .form-group textarea {
+            height: 110px;
+            resize: none;
+        }
+
+        .send-btn {
+            margin-top: 10px;
+            border: none;
+            background: #222;
+            color: white;
+
+            padding: 15px 30px;
+
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .send-btn:hover {
+            background: #b86c4b;
+        }
+
+        /* =========================
+           CONTACT INFO
+        ========================= */
+
+        .contact-info {
+            padding: 20px 0;
+        }
+
+        .contact-info h2 {
+            font-family: "DM Serif Display", serif;
+            font-size: 38px;
+            font-weight: 400;
+            margin-bottom: 35px;
+        }
+
+        .info-item {
+            margin-bottom: 30px;
+        }
+
+        .info-item h4 {
+            text-transform: uppercase;
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: #999;
+            margin-bottom: 8px;
+        }
+
+        .info-item p {
+            font-size: 13px;
+            line-height: 1.9;
+            color: #444;
+        }
+
+        .info-item a {
+            transition: 0.3s;
+        }
+
+        .info-item a:hover {
+            color: #b86c4b;
+        }
+
+        /* Social */
+
+        .social {
+            display: flex;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        .social a {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+
+            background: #e8e7e4;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 13px;
+
+            transition: 0.3s;
+        }
+
+        .social a:hover {
+            background: #222;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* =========================
+           WHATSAPP
+        ========================= */
+
+        .whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+
+            margin-top: 25px;
+
+            padding: 13px 20px;
+
+            background: #25D366;
+            color: white;
+
+            font-size: 12px;
+            font-weight: 500;
+
+            transition: 0.3s;
+        }
+
+        .whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(37,211,102,0.25);
+        }
+
+        /* =========================
+           MAP
+        ========================= */
+
+        .map-section {
+            width: 100%;
+            height: 350px;
+            filter: grayscale(100%);
+        }
+
+        .map-section iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #111;
+            color: white;
+            padding: 65px 30px 30px;
+        }
+
+        .footer-inner {
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-family: "DM Serif Display", serif;
+            font-size: 27px;
+            letter-spacing: 3px;
+        }
+
+        .footer-tagline {
+            color: #888;
+            font-size: 12px;
+            margin-top: 8px;
+        }
+
+        .footer-social {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 25px 0;
+        }
+
+        .footer-social a {
+            width: 35px;
+            height: 35px;
+            border: 1px solid #444;
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 12px;
+
+            transition: 0.3s;
+        }
+
+        .footer-social a:hover {
+            background: white;
+            color: #111;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 25px 0;
+        }
+
+        .footer-links a {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #aaa;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .copyright {
+            border-top: 1px solid #292929;
+            padding-top: 25px;
+            margin-top: 30px;
+
+            color: #666;
+            font-size: 9px;
+            letter-spacing: 1px;
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 900px) {
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 82px;
+                left: 0;
+                width: 100%;
+                background: white;
+
+                flex-direction: column;
+                gap: 0;
+
+                padding: 20px;
+                border-bottom: 1px solid #ddd;
+            }
+
+            nav.show {
+                display: flex;
+            }
+
+            nav a {
+                padding: 14px;
+            }
+
+            .consult-btn {
+                display: none;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .hero {
+                display: block;
+                padding-top: 45px;
+            }
+
+            .hero-content {
+                width: 100%;
+            }
+
+            .hero h1 {
+                font-size: 62px;
+            }
+
+            .hero-image {
+                position: relative;
+                right: auto;
+                top: auto;
+                width: 100%;
+                height: 350px;
+                margin-top: 40px;
+            }
+
+            .contact-section {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                padding: 0 18px;
+            }
+
+            .logo-text {
+                font-size: 21px;
+            }
+
+            .hero {
+                padding: 40px 20px 20px;
+            }
+
+            .hero h1 {
+                font-size: 52px;
+            }
+
+            .hero-image {
+                height: 270px;
+            }
+
+            .contact-section {
+                padding: 40px 20px 70px;
+            }
+
+            .form-box {
+                padding: 30px 22px;
+            }
+
+            .form-box h2,
+            .contact-info h2 {
+                font-size: 32px;
+            }
+
+            .footer-links {
+                flex-wrap: wrap;
+                gap: 18px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+    <div class="navbar">
+
+        <a href="index.html" class="logo">
+
+            
+
+            <div>
+                <div class="logo-text" style="font-size: 25px;">
+                    <a class="brand" href="index.html">SR<span style="color: burlywood;">FURNITURE</span></a>
+                    
+                </div>
+            </div>
+
+        </a>
+
+
+        <nav id="mainNav">
+
+            <a href="index.html">HOME</a>
+
+            <a href="aboutas.html">ABOUT US</a>
+
+            <a href="sofa.html">SOFAS</a>
+
+            <a href="chair.html">CHAIRS</a>
+
+            <a href="dining.html">DINING</a>
+
+            <a href="bedroom.html">BEDROOM</a>
+
+            <a href="contact.html" class="active">CONTACT</a>
+
+        </nav>
+
+
+        <a href="#contactForm" class="consult-btn" style="font:!important;">
+            Book Consultation
+        </a>
+
+
+        <div class="menu-btn" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            SR Furnitures
+        </div>
+
+        <h1>
+            Let's create
+            <span>beautiful</span>
+            spaces.
+        </h1>
+
+        <p style="font-style: italic;">
+            Whether you're furnishing a new home or looking
+            for that perfect statement piece, our team is here
+            to help you find furniture that feels right for you.
+        </p>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <!-- Replace this image with your furniture image -->
+        <img src="img/sofa.jpg"
+             alt="SR Furnitures">
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     CONTACT SECTION
+========================= -->
+
+<section class="contact-section">
+
+
+    <!-- CONTACT FORM -->
+
+    <div class="form-box" id="contactForm">
+
+        <h2>Contact Us</h2>
+
+        <p class="subtitle">
+            Fill out the form below and our team will get
+            back to you shortly.
+        </p>
+
+
+        <form onsubmit="sendMessage(event)">
+
+            <div class="form-group">
+
+                <label>YOUR NAME</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>EMAIL ADRESS</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>PHONE NUMBER</label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="+91 00000 00000"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>INTERESTED IN</label>
+
+                <select id="interest">
+
+                    <option value="">
+                        Select a category
+                    </option>
+
+                    <option>Sofa</option>
+
+                    <option>Chair</option>
+
+                    <option>Dining</option>
+
+                    <option>Bedroom Furniture</option>
+
+                    <option>Custom Furniture</option>
+
+                    <option>Interior Furniture</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>YOUR MASSAGE</label>
+
+                <textarea
+                    id="message"
+                    placeholder="Tell us what you are looking for..."
+                    required></textarea>
+
+            </div>
+
+
+            <button type="submit" class="send-btn">
+                SEND MEASSAGE
+            </button>
+
+        </form>
+
+    </div>
+
+
+
+    <!-- CONTACT INFORMATION -->
+
+    <div class="contact-info">
+
+        <h2>
+            SR Furnitures
+        </h2>
+
+
+        <div class="info-item">
+
+            <h4>Visit Our Showroom</h4>
+
+            <p>
+                SR Furnitures<br>
+                Kerala, India<br>
+                Showroom & Furniture Gallery
+            </p>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <h4>Call Us</h4>
+
+            <p>
+                <a href="tel:+919876543210">
+                    +91 98765 43210
+                </a>
+            </p>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <h4>Email Us</h4>
+
+            <p>
+                <a href="mailto:info@srfurnitures.com">
+                    info@srfurnitures.com
+                </a>
+            </p>
+
+        </div>
+
+
+        <div class="info-item">
+
+            <h4>Opening Hours</h4>
+
+            <p>
+                Monday – Saturday<br>
+                10:00 AM – 9:00 PM<br><br>
+
+                Sunday<br>
+                11:00 AM – 6:00 PM
+            </p>
+
+        </div>
+
+
+        <!-- WhatsApp -->
+
+        <a
+            class="whatsapp"
+            href="https://wa.me/919876543210"
+            target="_blank">
+
+            <i class="fa-brands fa-whatsapp" ></i>
+
+            CHAT ON WTHATSAPP
+
+        </a>
+
+
+        <!-- Social Media -->
+
+        <div class="social">
+
+            <a href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a href="#" aria-label="Pinterest">
+                <i class="fa-brands fa-pinterest-p"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================
+     GOOGLE MAP
+========================= -->
+
+<section class="map-section">
+
+    <!-- Replace the iframe with your showroom's Google Maps embed -->
+
+    <iframe
+        src="https://www.google.com/maps?q=Kerala,India&output=embed"
+        loading="lazy">
+    </iframe>
+
+</section>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-inner">
+
+        <div class="footer-logo">
+            SR FURNITURES
+        </div>
+
+        <div class="footer-tagline">
+            Crafted for beautiful living.
+        </div>
+
+
+        <div class="footer-social">
+
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="index.html">
+                HOME
+            </a>
+
+            <a href="about.html">
+                ABOUT US
+            </a>
+
+            <a href="sofa.html">
+                SOFAS
+            </a>
+
+            <a href="chair.html">
+               CHAIRS
+            </a>
+
+            <a href="dining.html">
+              DININGS
+            </a>
+
+            <a href="bedroom.html">
+                BEDROOM
+            </a>
+
+            <a href="contact.html">
+             CONTACT
+            </a>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 SR FURNITURES.
+            ALL RIGHTS RESERVED.
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+    /* Mobile Menu */
+
+    function toggleMenu() {
+
+        const nav = document.getElementById("mainNav");
+
+        nav.classList.toggle("show");
+
+    }
+
+
+    /* Contact Form */
+
+    function sendMessage(event) {
+
+        event.preventDefault();
+
+        const name =
+            document.getElementById("name").value;
+
+        const phone =
+            document.getElementById("phone").value;
+
+        const interest =
+            document.getElementById("interest").value;
+
+        const message =
+            document.getElementById("message").value;
+
+
+        const whatsappNumber = "919876543210";
+
+
+        const text =
+            `Hello SR Furnitures,%0A%0A` +
+            `Name: ${name}%0A` +
+            `Phone: ${phone}%0A` +
+            `Interested In: ${interest}%0A` +
+            `Message: ${message}`;
+
+
+        const whatsappURL =
+            `https://wa.me/${whatsappNumber}?text=${text}`;
+
+
+        window.open(whatsappURL, "_blank");
+
+    }
+
+</script>
+
+
+</body>
+</html>
