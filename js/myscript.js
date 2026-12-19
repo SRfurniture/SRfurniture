@@ -19,7 +19,7 @@ function filterProducts(){
 function openCart(){
   if(!cart.length){alert('Your cart is empty.');return}
   const lines=cart.map(p=>`${p.name} x ${p.qty} — ${p.price}`).join('\n');
-  const msg=encodeURIComponent('Hello SR Furnitures, I would like to order:\n'+lines);
+  const msg=encodeURIComponent('Hello FURBO Furniture, I would like to order:\n'+lines);
   window.open('https://wa.me/'+WHATSAPP+'?text='+msg,'_blank');
 }
 updateCart();
@@ -44,7 +44,7 @@ function addToCart(id,name,price){
 }
 function buyNow(name,price){
   const msg=encodeURIComponent(
-    'Hello SR Furnitures, I am interested in '+name+
+    'Hello FURBO Furniture, I am interested in '+name+
     ' priced at '+price+'. Please share availability and details.'
   );
   window.open('https://wa.me/'+WHATSAPP+'?text='+msg,'_blank');
@@ -65,7 +65,7 @@ function openCart(){
     return;
   }
   const lines=cart.map(p=>p.name+' x '+p.qty+' — '+p.price).join('\n');
-  const msg=encodeURIComponent('Hello SR Furnitures, I would like to order:\n'+lines);
+  const msg=encodeURIComponent('Hello FURB OFurniture, I would like to order:\n'+lines);
   window.open('https://wa.me/'+WHATSAPP+'?text='+msg,'_blank');
 }
 updateCart();
@@ -91,7 +91,7 @@ function addToCart(id,name,price){
 }
 function buyNow(name,price){
   const msg=encodeURIComponent(
-    'Hello SR Furnitures, I am interested in '+name+
+    'Hello FURBO Furniture, I am interested in '+name+
     ' priced at '+price+'. Please share availability and details.'
   );
   window.open('https://wa.me/'+WHATSAPP+'?text='+msg,'_blank');
@@ -112,7 +112,7 @@ function openCart(){
     return;
   }
   const lines=cart.map(p=>p.name+' x '+p.qty+' — '+p.price).join('\\n');
-  const msg=encodeURIComponent('Hello SR Furnitures, I would like to order:\\n'+lines);
+  const msg=encodeURIComponent('Hello FURBO Furniture, I would like to order:\\n'+lines);
   window.open('https://wa.me/'+WHATSAPP+'?text='+msg,'_blank');
 }
 updateCart();
@@ -140,7 +140,7 @@ function addToCart(id,name,price){
 }
 function buyNow(name,price){
   const msg=encodeURIComponent(
-    'Hello SR Furnitures, I am interested in '+name+
+    'Hello FURBO Furniture, I am interested in '+name+
     ' priced at '+price+'. Please share availability and details.'
   );
   window.open('https://wa.me/'+WHATSAPP+'?text='+msg,'_blank');
@@ -161,7 +161,7 @@ function openCart(){
     return;
   }
   const lines=cart.map(p=>p.name+' x '+p.qty+' — '+p.price).join('\n');
-  const msg=encodeURIComponent('Hello SR Furnitures, I would like to order:\n'+lines);
+  const msg=encodeURIComponent('Hello FURBO Furniture, I would like to order:\n'+lines);
   window.open('https://wa.me/'+WHATSAPP+'?text='+msg,'_blank');
 }
 updateCart();
