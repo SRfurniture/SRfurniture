@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Premium Kerala furniture — handcrafted teak, cane and contemporary furniture for modern homes.">
-  <title>FURBO | Premium Furniture</title>
+  <title>FURBO Furniture | Premium Furniture</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
@@ -26,7 +26,7 @@
       z-index:1030;
     }
     .sr-navbar .navbar{padding:12px 0}
-    .sr-brand{
+    .sr-brand {
       font-family:Georgia,serif;
       font-size:25px;
       font-weight:700;
@@ -34,7 +34,7 @@
       color:var(--ink);
       margin-right:24px;
     }
-    .sr-brand {color:burlywood;margin-left:4px}
+    .sr-brand span {color:burlywood;margin-left:4px}
     .sr-brand:hover{color:var(--ink)}
     .sr-navlinks{gap:12px}
     .sr-navbar .nav-link{
@@ -243,7 +243,7 @@
 <header class="sr-navbar sticky-top">
   <nav class="navbar navbar-expand-lg">
     <div class="container">
-      <a class="navbar-brand sr-brand" href="#home">FURBO</a>
+      <a class="navbar-brand sr-brand" href="#home"><span<FURBO Furniture</span></a>
 
       <button class="navbar-toggler sr-menu-toggle" type="button"
               data-bs-toggle="collapse" data-bs-target="#srMainNav"
@@ -375,7 +375,7 @@
 
   <div class="checkout-page" id="checkout-page" aria-hidden="true">
     <div class="checkout-wrap">
-      <div class="checkout-top"><div><div class="eyebrow">SR Furnitures</div><h2>Checkout</h2></div><button class="wishlist-close" type="button" aria-label="Back to shopping cart" onclick="closeCheckout()"><i class="fa-solid fa-xmark"></i></button></div>
+      <div class="checkout-top"><div><div class="eyebrow">FURBO Furniture</div><h2>Checkout</h2></div><button class="wishlist-close" type="button" aria-label="Back to shopping cart" onclick="closeCheckout()"><i class="fa-solid fa-xmark"></i></button></div>
       <p style="color:var(--muted)">Review your order and enter delivery details.</p>
       <div class="checkout-summary"><strong>Order summary</strong><div id="checkout-summary-items" style="margin-top:10px"></div><div class="cart-total">Total: ₹<span id="checkout-total">0</span></div></div>
       <form class="checkout-form" id="checkout-form">
@@ -435,9 +435,9 @@
       </div>
       <div><h4>SHOP</h4><a href="#products">LIVING</a><a href="#products">DINING</a><a href="#products">BEDEOOM</a><a href="#products">CHAIRS</a></div>
       <div><h4>COMPANY</h4><a href="#story">OUR STORY</a><a href="#">USTOM FURNITURE</a><a href="#">CARE GUIDE</a></div>
-      <div><h4>CONTACT</h4><p>Kerala, India</p><p>+91 00000 00000</p><p>hello@FURBO.in</p></div>
+      <div><h4>CONTACT</h4><p>Kerala, India</p><p>+91 00000 00000</p><p>hello@FURBOFurnitureO.in</p></div>
     </div>
-    <div class="copyright" style="text-align: center;">© 2026 SRFURNITURE. All rights reserved.</div>
+    <div class="copyright" style="text-align: center;">© 2026 FURBOFurniture. All rights reserved.</div>
     
   </div>
   
@@ -456,9 +456,9 @@
   let cart = [];
 
   try {
-    const savedWishlist = JSON.parse(localStorage.getItem('srFurnitureWishlist') || '[]');
+    const savedWishlist = JSON.parse(localStorage.getItem('FURBOFurnitureeWishlist') || '[]');
     if (Array.isArray(savedWishlist)) wishlist = savedWishlist.filter(id => furnitureProducts[id]);
-    const savedCart = JSON.parse(localStorage.getItem('srFurnitureCart') || '[]');
+    const savedCart = JSON.parse(localStorage.getItem('FURBOFurnitureCart') || '[]');
     if (Array.isArray(savedCart)) {
       cart = savedCart.map(item => {
         if (!item || !item.id) return null;
@@ -482,12 +482,12 @@
   }
 
   function saveWishlist() {
-    try { localStorage.setItem('srFurnitureWishlist', JSON.stringify(wishlist)); }
+    try { localStorage.setItem('FURBOFurnitureWishlist', JSON.stringify(wishlist)); }
     catch (error) { console.warn('Wishlist could not be saved in this browser.'); }
   }
 
   function saveCart() {
-    try { localStorage.setItem('srFurnitureCart', JSON.stringify(cart)); }
+    try { localStorage.setItem('FURBOFurnitureCart', JSON.stringify(cart)); }
     catch (error) { console.warn('Cart could not be saved in this browser.'); }
   }
 
